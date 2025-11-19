@@ -129,6 +129,10 @@ int main()
 				cv::resize(visualizeImgSeamCarve, visualizeImgSeamCarveResize, cv::Size(dim.width, dim.height));
 				cvui::imshow(VISUALIZE_WINDOW_NAME, visualizeImgSeamCarveResize);
 			}
+			else
+			{
+				cv::namedWindow(VISUALIZE_WINDOW_NAME, cv::WINDOW_NORMAL);
+			}
 
 			/******************* Comparism Betwn Dynamic & Greedy Window *******************/
 			if (showImageGenerated)
